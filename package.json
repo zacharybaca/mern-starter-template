@@ -1,0 +1,20 @@
+{
+  "name": "mern-starter-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lean MERN stack starter template with Vite, React, Express, Mongoose, native fetch, CSS Modules, and Vitest.",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server run start",
+    "test": "npm --prefix client run test",
+    "format": "prettier --write \"**/*.{js,jsx,css,json,md}\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "prettier": "^3.4.2"
+  }
+}

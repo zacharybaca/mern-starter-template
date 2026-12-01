@@ -28,5 +28,6 @@ coverage/
 Thumbs.db
 *.swp
 *.swo
+*:Zone.Identifier*
 .vscode/*
 !.vscode/extensions.json

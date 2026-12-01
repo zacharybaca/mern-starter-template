@@ -9,9 +9,9 @@ A stripped-down, production-ready MERN stack template built to skip boilerplate 
 
 ## Quick Start
 
-1. **Install dependencies** (root, server, and client):
+1. **Install dependencies** (root, server, and client workspaces):
    ```bash
-   npm run install:all
+   npm install
    ```
 
 2. **Configure environment variables:**
@@ -35,7 +35,7 @@ A stripped-down, production-ready MERN stack template built to skip boilerplate 
 
 | Command | Description |
 | --- | --- |
-| `npm run install:all` | Installs dependencies for root, `server/`, and `client/` |
+| `npm install` | Installs dependencies for the root, `server/`, and `client/` workspaces |
 | `npm run dev` | Runs Express API and Vite dev server concurrently |
 | `npm run build` | Builds the React production bundle into `client/dist` |
 | `npm start` | Starts Express in production mode (serves `client/dist` + `/api`) |
@@ -69,5 +69,6 @@ A stripped-down, production-ready MERN stack template built to skip boilerplate 
 │       ├── app.js
 │       └── server.js
 ├── render.yaml                  # Single-service Render deployment
+├── package-lock.json            # Reproducible workspace installs
 └── package.json
 ```
